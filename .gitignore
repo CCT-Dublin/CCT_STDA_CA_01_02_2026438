@@ -206,3 +206,4 @@ tests-result.xml
 *.DS_Store
 data/*
 CCT_STDA_CA_02_60S/data/*.csv
+test.py
