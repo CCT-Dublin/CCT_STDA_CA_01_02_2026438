@@ -82,8 +82,8 @@ It is recommended to create a dedicated Python virtual environment before instal
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/CCT-Dublin/CCT_STDA_CA_01_40S.git
-cd CCT_STDA_CA_01_40S
+git clone https://github.com/CCT-Dublin/CCT_STDA_CA_01_02_2026438.git
+cd CCT_STDA_CA_01_02_2026438
 ```
 
 ### 2. Create a virtual environment

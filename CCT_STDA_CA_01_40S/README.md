@@ -86,12 +86,8 @@ CCT_STDA_CA_01_40S/
 │   └── Stats- HDip DBA Sept-26 CA-1 40%.docx
 ├── notebooks/
 │   └── CCT_STDA_CA_01_40S_2026438.ipynb
-├── .gitignore
-├── .python-version
-├── LICENSE
-├── README.md
-├── requirements-dev.txt
-└── requirements.txt
+│
+└── README.md
 ```
 
 ## Getting Started
@@ -99,9 +95,8 @@ CCT_STDA_CA_01_40S/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/CCT-Dublin/CCT_STDA_CA_01_40S.git
-
-cd CCT_STDA_CA_01_40S
+git clone https://github.com/CCT-Dublin/CCT_STDA_CA_01_02_2026438.git
+cd CCT_STDA_CA_01_02_2026438
 ```
 
 ### 2. Create a Virtual Environment
@@ -152,13 +147,35 @@ Open:
 
 `notebooks/CCT_STDA_CA_01_40S_2026438.ipynb`
 
+## 📚 Documentation and References
 
-## 📔 Academic Context
+Academic sources and supporting materials are documented throughout the notebook using the **Harvard referencing style**.
 
-This project was developed as part of the **Higher Diploma in Data Analytics in Business**, under the *Stats for Data Analytics* module at CCT College Dublin.
+Additional academic documentation, assignment guidelines, and referencing materials are available in the `docs/` directory.
 
-**Assessment:** CA1 — Individual Assignment
-**Weighting:** 40%
+
+## ⚠️ Academic Integrity and AI Declaration
+
+This is an individual academic assignment.
+
+All technical implementations, data analysis, model evaluation, and interpretation of results are undertaken and verified by the student.
+
+Generative AI tools, where permitted by the assignment guidelines, are used only as supporting tools for activities such as brainstorming, planning, research assistance, and improving written communication.
+
+All permitted AI usage will be documented in accordance with the CCT College Dublin AI Declaration requirements. Supporting academic documentation, assignment guidelines and the [AI Declaration](./docs/CCT_STDA_CA_01_40S_2026438.docx) are available in the `docs/` directory.
+
+
+## 🎓 Academic Information
+
+| Field | Details |
+|---|---|
+| Institution | CCT College Dublin |
+| Programme | Higher Diploma in Science in Data Analytics for Business |
+| Module | HDSDAB Sep26 FT | Statistical Techniques for Data Analysis |
+| Assignment | CA1 – Statistical Techniques for Data Analysis |
+| Assignment Type | Individual |
+| Weighting | 40% |
+| Submission Date | 1 November 2026 |
 
 ---
 
@@ -168,4 +185,4 @@ This project was developed as part of the **Higher Diploma in Data Analytics in 
 
 | Versão Do Document |        Editor      |    Data    |  Percentage Complete  |
 |        :---:       |        :---:       |    :---:   |         :---:         |
-|        1.0.0       | Matheus S. Silva   | 2026-10-31 |          86%          |
+|        1.1.0       | Matheus S. Silva   | 2026-12-07 |          100%         |
