@@ -1,91 +1,33 @@
-# 🏦 Credit Card Fraud Detection — Statistical Analysis
+# 🎓 Statistical Techniques for Data Analysis — Academic Projects
 
-## 🎯 Project Overview
+## 📌 Repository Overview
 
-This project investigates credit card transactions using descriptive and inferential statistical techniques in Python.
+This repository contains the academic projects developed for the **Statistical Techniques for Data Analysis** module at **CCT College Dublin**, as part of the Higher Diploma in Science in Data Analytics for Business.
 
-The main objective is to explore the characteristics of fraudulent and legitimate transactions and evaluate the application of probability distributions to real-world financial data.
+The repository is organized into two independent assignments, each with its own objectives, documentation, methodology, and deliverables.
 
-📈  The statistical analysis focuses on three probability distributions:
+| Assignment | Weighting | Description |
+|---|---:|---|
+| **CA1 – Statistical Techniques for Data Analysis** | 40% | First continuous assessment project. |
+| **CA2 – Statistical Techniques for Data Analysis** | 60% | Second continuous assessment project, focusing on statistical analysis of flight delays and cancellations. |
 
-- **Binomial Distribution:** Investigating the probability of fraudulent transactions.
-- **Poisson Distribution:** Analysing transaction counts over fixed time intervals.
-- **Normal Distribution:** Investigating the distribution and statistical characteristics of selected numerical variables.
-
-The project also examines the impact of class imbalance, skewness, and the assumptions associated with each statistical distribution.
-
-## Dataset
-
-**Source:** [Credit Card Fraud Detection — Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
-
-The dataset contains credit card transactions made by European cardholders during September 2013, covering a period of two days.
-
-| Dataset characteristic | Description |
-|---|---|
-| Total transactions | 284,807 |
-| Fraudulent transactions | 492 |
-| Legitimate transactions | 284,315 |
-| Total features | 31 |
-| Fraud proportion | Approximately 0.172% |
-
-### 👨🏾‍🔬 Dataset Features
-
-- `Time`: Seconds elapsed between each transaction and the first transaction.
-- `V1`–`V28`: Anonymised numerical features obtained through Principal Component Analysis (PCA).
-- `Amount`: Transaction amount.
-- `Class`: Target variable identifying fraudulent (1) and legitimate (0) transactions.
-
-The dataset presents a highly imbalanced class distribution, which is an important consideration throughout the statistical analysis.
-
-## 🎯 Project Objectives
-
-1. Explore the dataset using descriptive statistics.
-2. Investigate the distribution of legitimate and fraudulent transactions.
-3. Analyse numerical variables and their statistical characteristics.
-4. Apply the Binomial distribution to model fraudulent transaction occurrences.
-5. Apply the Poisson distribution to investigate transaction counts over time.
-6. Investigate the suitability of the Normal distribution for selected numerical variables.
-7. Compare and critically evaluate the statistical distributions used.
-
-## 👨🏾‍🏫 Methodology
-
-The project follows the stages below:
-
-1. **Data Loading and Inspection:** Importing the dataset and examining its structure.
-2. **Data Quality Assessment:** Investigating missing values, duplicates, and data consistency.
-3. **Exploratory Data Analysis:** Calculating descriptive statistics and creating visualizations.
-4. **Binomial Distribution:** Modelling binary fraudulent transaction outcomes.
-5. **Poisson Distribution:** Modelling transaction counts over defined time intervals.
-6. **Normal Distribution:** Investigating continuous numerical variables.
-7. **Statistical Comparison:** Evaluating the suitability, assumptions, and limitations of the distributions.
-8. **Conclusion:** Summarising the findings and statistical insights.
-
-## 🗂 Technologies and Libraries
-
-The project uses Python and the following libraries:
-
-- Python
-- Jupyter Notebook
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- SciPy
-- Scikit-learn
-
-## 📂 Repository Structure
+## 📁 Repository Structure
 
 ```text
-CCT_STDA_CA_01_40S/
+Statistical-Techniques-for-Data-Analysis/
 │
-├── data/
-│   └── creditcard.csv
-├── docs/
-│   ├── CCT_STDA_CA_01_40S_2026438.docx
-│   ├── Harvard_Referencing_Handbook__includes_AI_new.pdf
-│   └── Stats- HDip DBA Sept-26 CA-1 40%.docx
-├── notebooks/
-│   └── CCT_STDA_CA_01_40S_2026438.ipynb
+├── CCT_STDA_CA_01_40S/
+│   ├── data/
+│   ├── docs/
+│   ├── notebooks/
+│   └── README.md
+│
+├── CCT_STDA_CA_02_60S/
+│   ├── data/
+│   ├── docs/
+│   ├── notebooks/
+│   └── README.md
+│
 ├── .gitignore
 ├── .python-version
 ├── LICENSE
@@ -94,78 +36,73 @@ CCT_STDA_CA_01_40S/
 └── requirements.txt
 ```
 
-## Getting Started
+Each assignment is maintained in a separate directory to ensure clear organization and independent documentation.
 
-### 1. Clone the Repository
+## 📚 Assignments
 
-```bash
-git clone https://github.com/CCT-Dublin/CCT_STDA_CA_01_40S.git
+### 1. CA1 – Continuous Assessment 1
 
-cd CCT_STDA_CA_01_40S
-```
+<badge color="info">40% Weighting</badge>
 
-### 2. Create a Virtual Environment
+The first assessment focuses on the application of statistical techniques to a selected dataset, following the requirements established by the module.
 
-```bash
-conda create -n $(basename $(pwd)) python=3.14.*
-```
+- **Project Directory:** `CCT_STDA_CA_01_40S/`
+- **Documentation:** [CA1 README](./CCT_STDA_CA_01_40S/README.md)
 
-Activate the environment:
+### 2. CA2 – Continuous Assessment 2
 
-**macOS / Linux**
+<badge color="success">60% Weighting</badge>
 
-```bash
-conda activate $(basename $(pwd))
-```
+The second assessment investigates airline operational performance using the Flight Delay and Cancellation Dataset (2019–2023).
 
+The project applies descriptive statistics, confidence interval analysis, parametric and non-parametric hypothesis testing, and regression analysis to investigate flight delays, cancellations, and operational relationships.
 
-### 3. Install Dependencies
+- **Project Directory:** `CCT_STDA_CA_02_60S/`
+- **Documentation:** [CA2 README](./CCT_STDA_CA_02_60S/README.md)
 
-```bash
-pip install -r requirements-dev.txt
-```
+## 🛠️ Technologies
 
-### 4. Download the Dataset ~~ ⚠⚠ This part is optional! ⚠⚠
+The projects use Python and its scientific computing ecosystem, including:
 
-Download the dataset directly from Kaggle:
+- Python
+- Jupyter Notebook / JupyterLab
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- SciPy
+- Statsmodels
+- Scikit-learn (where applicable)
 
-[Credit Card Fraud Detection — Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
+The specific technologies and dependencies used in each assessment are documented in their respective README files.
 
-Extract `creditcard.csv` and place it inside the `data/` directory.
+## 🎓 Academic Information
 
-```text
-data/
-└── creditcard.csv
-```
+| Field | Details |
+|---|---|
+| Institution | CCT College Dublin |
+| Programme | Higher Diploma in Science in Data Analytics for Business |
+| Module | HDSDAB Sep26 FT – Statistical Techniques for Data Analysis |
+| Academic Year | 2026 |
+| Assignments | CA1 (40%) and CA2 (60%) |
+| Assignment Type | Individual |
 
+## 📖 Documentation and Academic References
 
-* **License** [Database: Open Database, Contents: Database Contents](https://opendatacommons.org/licenses/dbcl/1-0/)
-* **Note:** The original dataset is `not included` in this repository because of its file size. Users must download it independently from Kaggle.
+Each assignment includes its own documentation, supporting materials, and academic references.
 
-### 5. Run the Jupyter Notebook
+Referencing follows the Harvard referencing style, in accordance with the academic requirements of CCT College Dublin.
 
-```bash
-jupyter lab
-```
+## ⚠️ Academic Integrity
 
-Open:
+These projects are individual academic assignments. All implementations, analyses, statistical evaluations, and interpretations are reviewed and verified by the student.
 
-`notebooks/CCT_STDA_CA_01_40S_2026438.ipynb`
-
-
-## 📔 Academic Context
-
-This project was developed as part of the **Higher Diploma in Data Analytics in Business**, under the *Stats for Data Analytics* module at CCT College Dublin.
-
-**Assessment:** CA1 — Individual Assignment
-**Weighting:** 40%
+Permitted use of generative AI tools is documented in accordance with the college's academic integrity and AI declaration requirements.
 
 ---
 
-*This repository is intended for academic and educational purposes.*
+**Author:** Matheus S. Silva
 
-## Document Version
+**E-mail:** 2026438@student.cct.ie
 
-| Versão Do Document |        Editor      |    Data    |  Percentage Complete  |
-|        :---:       |        :---:       |    :---:   |         :---:         |
-|        1.0.0       | Matheus S. Silva   | 2026-10-31 |          86%          |
+**Institution:** CCT College Dublin
+
+**Module:** Statistical Techniques for Data Analysis
